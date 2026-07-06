@@ -1,0 +1,142 @@
+/* Reset and Font Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background and Text Colors */
+html, body {
+    background-color: #121212; /* Deep matte black background */
+    color: #e0e0e0; /* Soft off-white for comfortable reading */
+    line-height: 1.6;
+    height: auto;           /* Allows the window height to grow with content */
+    min-height: 100% !important;
+    overflow-y: visible !important; /* Forces the browser vertical scrollbar to remain active */
+}
+
+body {
+    padding: 20px;
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    margin: 40px 0;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #888888; /* Smooth medium grey */
+    font-size: 1.1rem;
+}
+
+/* Main Layout Container */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 60px; /* Gives nice breathing room at the bottom of the page */
+}
+
+/* Section Headings */
+.section-title {
+    color: #ffffff;
+    margin: 40px 0 20px 0;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #2d2d2d;
+    padding-bottom: 8px;
+}
+
+/* ==========================================
+   GAME PLAYER WINDOW STYLING
+========================================== */
+.game-container {
+    text-align: center;
+    background-color: #1e1e1e; /* Sleek dark grey container */
+    border: 1px solid #2d2d2d;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7);
+}
+
+.game-container h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+/* Responsive Wrapper to maintain a perfect 16:9 gameplay screen */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: visible; /* Changed from hidden to avoid clipping master document containers */
+    border-radius: 8px;
+    background: #000000;
+    border: 1px solid #3a3a3a;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* ==========================================
+   GAME SELECTION GRID STYLING
+========================================== */
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+/* Clickable Game Thumb Cards */
+.game-card {
+    background-color: #1e1e1e;
+    border: 1px solid #2d2d2d;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Smooth pop-out hover animation */
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: #555555;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Game Thumbnails */
+.game-thumb {
+    width: 100%;
+    height: 130px;
+    object-fit: cover; /* Prevents thumbnails from stretching weirdly */
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+/* Game Title under the picture */
+.game-card h3 {
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.game-card:hover h3 {
+    color: #cccccc; /* Subtle text light up on hover */
+}
